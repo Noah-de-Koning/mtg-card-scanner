@@ -1,3 +1,11 @@
+data/
+models/
+test/photos/
+*.pt
+LOG.md
+
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
