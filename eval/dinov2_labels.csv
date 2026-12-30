@@ -1,0 +1,177 @@
+photo,condition,name,set,collector_number,lang,multi_printing,iou,card_found,match,score,card_top1,card_top5,printing_top1,printing_top5
+sleeved/20261228_154319.jpg,sleeved,The Ur-Dragon,cmm,361,ja,1,1.000,1,The Ur-Dragon (cmm 361),0.803,1,1,1,1
+hard/20261228_154330.jpg,hard,The Ur-Dragon,cmm,361,ja,1,1.000,1,"Elesh Norn, Grand Cenobite (mul 133z)",0.637,0,0,0,0
+hard/20261228_154340.jpg,hard,The Ur-Dragon,cmm,361,ja,1,1.000,1,Thoughtseize (otp 70),0.694,0,0,0,0
+hard/20261228_154345.jpg,hard,The Ur-Dragon,cmm,361,ja,1,1.000,1,Daze (soa 145),0.594,0,0,0,0
+sleeved/20261228_154357.jpg,sleeved,Drown in Dreams,mic,51,ja,1,1.000,1,Drown in Dreams (mic 51),0.816,1,1,1,1
+sleeved/20261228_154403.jpg,sleeved,Primal Vigor,wot,59,ja,0,1.000,1,Primal Vigor (wot 59),0.851,1,1,1,1
+sleeved/20261228_154406.jpg,sleeved,Branching Evolution,mh3,285,ja,1,1.000,1,Branching Evolution (mh3 285),0.838,1,1,1,1
+sleeved/20261228_154409.jpg,sleeved,March of Swirling Mist,neo,61,ja,1,1.000,1,March of Swirling Mist (pneo 61p),0.812,1,1,0,1
+sleeved/20261228_154411.jpg,sleeved,Spinning Wheel Kick,neo,207,ja,0,1.000,1,Spinning Wheel Kick (neo 207),0.783,1,1,1,1
+sleeved/20261228_154414.jpg,sleeved,Gyre Sage,gtc,123,ja,1,1.000,1,Gyre Sage (gtc 123),0.746,1,1,1,1
+sleeved/20261228_154416.jpg,sleeved,"Zimone, Paradox Sculptor",fdn,351,ja,1,1.000,1,"Zimone, Paradox Sculptor (fdn 412)",0.807,1,1,0,1
+foil/20261228_154420.jpg,foil,Pest Infestation,otp,30,ja,1,1.000,1,Pest Infestation (otp 30),0.853,1,1,1,1
+easy/20261228_154424.jpg,easy,Mnemonic Sphere,neo,64,ja,0,1.000,1,Mnemonic Sphere (neo 64),0.855,1,1,1,1
+easy/20261228_154430.jpg,easy,Dokuchi Shadow-Walker,neo,94,ja,1,1.000,1,Dokuchi Shadow-Walker (neo 94),0.747,1,1,1,1
+sleeved/20261228_154433.jpg,sleeved,"Sidequest: Hunt the Mark // Yiazmat, Ultimate Mark",fin,453,ja,1,1.000,1,"Sidequest: Hunt the Mark // Yiazmat, Ultimate Mark (fin 453)",0.743,1,1,1,1
+hard/20261228_154451.jpg,hard,Drown in Dreams,mic,51,ja,1,1.000,1,Drown in Dreams (mic 51),0.644,1,1,1,1
+hard/20261228_154455.jpg,hard,Dokuchi Shadow-Walker,neo,94,ja,1,1.000,1,Veil of Summer (soa 190),0.598,0,0,0,0
+hard/20261228_154458.jpg,hard,Mnemonic Sphere,neo,64,ja,0,1.000,1,Jin-Gitaxias // The Great Synthesis (mom 339),0.589,0,1,0,1
+foil/20261228_154502.jpg,foil,Pest Infestation,otp,30,ja,1,1.000,1,Pest Infestation (otp 30),0.769,1,1,1,1
+hard/20261228_154507.jpg,hard,"Zimone, Paradox Sculptor",fdn,351,ja,1,1.000,1,"Zimone, Paradox Sculptor (fdn 412)",0.748,1,1,0,1
+hard/20261228_154510.jpg,hard,Gyre Sage,gtc,123,ja,1,1.000,1,Triumph of the Hordes (soa 189),0.706,0,0,0,0
+hard/20261228_154515.jpg,hard,Spinning Wheel Kick,neo,207,ja,0,1.000,1,Feed the Swarm (soa 159),0.693,0,0,0,0
+hard/20261228_154522.jpg,hard,March of Swirling Mist,neo,61,ja,1,1.000,1,Awaken the Woods (soa 179),0.674,0,0,0,0
+hard/20261228_154526.jpg,hard,Branching Evolution,mh3,285,ja,1,1.000,1,Awaken the Woods (soa 179),0.701,0,0,0,0
+hard/20261228_154533.jpg,hard,Primal Vigor,wot,59,ja,0,1.000,1,Primal Vigor (wot 59),0.700,1,1,1,1
+hard/20261228_154536.jpg,hard,"Sidequest: Hunt the Mark // Yiazmat, Ultimate Mark",fin,453,ja,1,1.000,1,"Sidequest: Hunt the Mark // Yiazmat, Ultimate Mark (fin 453)",0.711,1,1,1,1
+easy/20261228_154618.jpg,easy,Iceridge Serpent,tdm,49,en,0,1.000,1,Iceridge Serpent (tdm 49),0.865,1,1,1,1
+foil/20261228_154634.jpg,foil,Riverwalk Technique,tdm,54,en,0,1.000,1,Celestial Armor (fdn 364),0.735,0,1,0,1
+easy/20261228_154639.jpg,easy,Snowmelt Stag,tdm,57,en,0,1.000,1,Snowmelt Stag (tdm 57),0.789,1,1,1,1
+easy/20261228_154642.jpg,easy,Sibsig Appraiser,tdm,56,en,0,1.000,1,Perplexing Test (moc 229),0.771,0,0,0,0
+easy/20261228_154649.jpg,easy,Highspire Bell-Ringer,tdm,47,en,0,1.000,1,"Alesha, Who Laughs at Fate (fdn 404)",0.772,0,1,0,1
+foil/20261228_154653.jpg,foil,Temur Devotee,tdm,61,en,0,1.000,1,"Zimone, Paradox Sculptor (fdn 412)",0.723,0,0,0,0
+foil/20261228_154701.jpg,foil,Temur Devotee,tdm,61,en,0,1.000,1,Complete the Circuit (mom 351),0.656,0,0,0,0
+hard/20261228_154705.jpg,hard,Dispelling Exhale,tdm,41,en,0,1.000,1,Jin-Gitaxias // The Great Synthesis (mom 339),0.665,0,0,0,0
+easy/20261228_154709.jpg,easy,Agent of Kotis,tdm,36,en,0,1.000,1,Agent of Kotis (tdm 36),0.794,1,1,1,1
+easy/20261228_154711.jpg,easy,Fresh Start,tdm,46,en,0,1.000,1,Fresh Start (tdm 46),0.794,1,1,1,1
+foil/20261228_154715.jpg,foil,Humbling Elder,tdm,48,en,0,1.000,1,Humbling Elder (tdm 48),0.753,1,1,1,1
+easy/20261228_154718.jpg,easy,Unending Whisper,tdm,62,en,0,1.000,1,Unending Whisper (tdm 62),0.776,1,1,1,1
+foil/20261228_154724.jpg,foil,Dragonstorm Forecaster,tdm,43,en,0,1.000,1,Twinflame Tyrant (fdn 395),0.692,0,1,0,1
+foil/20261228_154749.jpg,foil,Stormshriek Feral // Flush Out,tdm,304,en,1,1.000,1,Stormshriek Feral // Flush Out (tdm 304),0.825,1,1,1,1
+easy/20261228_154754.jpg,easy,Runescale Stormbrood // Chilling Screech,tdm,221,en,1,1.000,1,Runescale Stormbrood // Chilling Screech (tdm 221),0.798,1,1,1,1
+easy/20261228_154755.jpg,easy,Equilibrium Adept,tdm,106,en,0,1.000,1,Equilibrium Adept (tdm 106),0.874,1,1,1,1
+easy/20261228_154758.jpg,easy,Meticulous Artisan,tdm,112,en,0,1.000,1,Meticulous Artisan (tdm 112),0.733,1,1,1,1
+foil/20261228_154800.jpg,foil,Seize Opportunity,tdm,119,en,0,1.000,1,Seize Opportunity (tdm 119),0.787,1,1,1,1
+foil/20261228_154804.jpg,foil,Underfoot Underdogs,tdm,129,en,0,1.000,1,Underfoot Underdogs (tdm 129),0.833,1,1,1,1
+easy/20261228_154816.jpg,easy,Molten Exhale,tdm,113,en,0,1.000,1,Molten Exhale (tdm 113),0.723,1,1,1,1
+easy/20261228_154818.jpg,easy,Shock Brigade,tdm,120,en,0,1.000,1,Shock Brigade (tdm 120),0.801,1,1,1,1
+easy/20261228_154821.jpg,easy,Channeled Dragonfire,tdm,102,en,1,1.000,1,Channeled Dragonfire (tdm 423),0.763,1,1,0,1
+easy/20261228_154826.jpg,easy,Stadium Headliner,tdm,122,en,1,1.000,1,Stadium Headliner (tdm 122),0.889,1,1,1,1
+easy/20261228_154841.jpg,easy,Gurmag Rakshasa,tdm,81,en,0,1.000,1,Gurmag Rakshasa (tdm 81),0.760,1,1,1,1
+easy/20261228_154843.jpg,easy,Feral Deathgorger // Dusk Sight,tdm,298,en,1,1.000,1,Feral Deathgorger // Dusk Sight (tdm 298),0.751,1,1,1,1
+easy/20261228_154852.jpg,easy,Salt Road Skirmish,tdm,88,en,0,1.000,1,Salt Road Skirmish (tdm 88),0.787,1,1,1,1
+easy/20261228_154856.jpg,easy,Unrooted Ancestor,tdm,96,en,0,1.000,1,Unrooted Ancestor (tdm 96),0.714,1,1,1,1
+foil/20261228_154858.jpg,foil,Wail of War,tdm,98,en,0,1.000,1,Wail of War (tdm 98),0.758,1,1,1,1
+easy/20261228_154901.jpg,easy,Dragon's Prey,tdm,79,en,0,1.000,1,Frontier Siege (tdc 256),0.737,0,0,0,0
+hard/20261228_154906.jpg,hard,Aggressive Negotiations,tdm,70,en,0,1.000,1,Hidetsugu Consumes All // Vessel of the All-Consuming (pneo 221s),0.608,0,0,0,0
+easy/20261228_154910.jpg,easy,Corroding Dragonstorm,tdm,75,en,1,1.000,1,Corroding Dragonstorm (tdm 75),0.855,1,1,1,1
+foil/20261228_154917.jpg,foil,Delta Bloodflies,tdm,77,en,0,1.000,1,Delta Bloodflies (tdm 77),0.697,1,1,1,1
+foil/20261228_154941.jpg,foil,Bloodfell Caves,tdm,250,en,1,1.000,1,Bloodfell Caves (tdm 250),0.771,1,1,1,1
+sleeved/20261228_154943.jpg,sleeved,Maelstrom of the Spirit Dragon,tdm,260,en,1,1.000,1,Maelstrom of the Spirit Dragon (ptdm 260s),0.820,1,1,0,1
+foil/20261228_154945.jpg,foil,Mountain,tdm,275,en,1,1.000,1,Mountain (tdm 275),0.790,1,1,1,1
+sleeved/20261228_154947.jpg,sleeved,Plains,tdm,272,en,1,1.000,1,Plains (tdm 272),0.757,1,1,1,1
+foil/20261228_154948.jpg,foil,Rugged Highlands,tdm,265,en,1,1.000,1,Rugged Highlands (tdm 265),0.830,1,1,1,1
+sleeved/20261228_154950.jpg,sleeved,Opulent Palace,tdm,264,en,1,1.000,1,Opulent Palace (ecc 157),0.929,1,1,0,1
+foil/20261228_154952.jpg,foil,Thornwood Falls,tdm,269,en,1,1.000,1,Game Trail (nec 169),0.706,0,0,0,0
+sleeved/20261228_154954.jpg,sleeved,Mystic Monastery,tdm,262,en,1,1.000,1,Mystic Monastery (tdm 262),0.924,1,1,1,1
+sleeved/20261228_154956.jpg,sleeved,Frontier Bivouac,tdm,256,en,1,1.000,1,Frontier Bivouac (ecc 150),0.853,1,1,0,1
+sleeved/20261228_154958.jpg,sleeved,Swiftwater Cliffs,tdm,268,en,1,1.000,1,Swiftwater Cliffs (tdm 268),0.831,1,1,1,1
+sleeved/20261228_155000.jpg,sleeved,Whirlwing Stormbrood // Dynamic Soar,tdm,234,en,1,1.000,1,Whirlwing Stormbrood // Dynamic Soar (tdm 234),0.761,1,1,1,1
+sleeved/20261228_155004.jpg,sleeved,Lie in Wait,tdm,203,en,0,1.000,1,Lie in Wait (tdm 203),0.736,1,1,1,1
+sleeved/20261228_155006.jpg,sleeved,Call the Spirit Dragons,tdm,174,en,1,1.000,1,Call the Spirit Dragons (tdm 174),0.800,1,1,1,1
+sleeved/20261228_155007.jpg,sleeved,Dragonback Assault,tdm,179,en,1,1.000,1,Dragonback Assault (tdm 179),0.828,1,1,1,1
+sleeved/20261228_155009.jpg,sleeved,Herd Heirloom,tdm,144,en,1,1.000,1,Herd Heirloom (tdm 144),0.860,1,1,1,1
+sleeved/20261228_155011.jpg,sleeved,Marang River Regent // Coil and Catch,tdm,51,en,1,1.000,1,Marang River Regent // Coil and Catch (ptdm 51s),0.785,1,1,0,1
+foil/20261228_155012.jpg,foil,Dragonologist,tdm,295,en,1,1.000,1,Celestial Armor (fdn 364),0.744,0,1,0,1
+sleeved/20261228_155015.jpg,sleeved,Kheru Goldkeeper,tdm,199,en,1,1.000,1,Kheru Goldkeeper (tdm 199),0.752,1,1,1,1
+sleeved/20261228_155017.jpg,sleeved,Armament Dragon,tdm,307,en,1,1.000,1,Armament Dragon (tdm 307),0.778,1,1,1,1
+foil/20261228_155019.jpg,foil,Karakyk Guardian,tdm,198,en,1,1.000,1,Karakyk Guardian (tdm 198),0.736,1,1,1,1
+sleeved/20261228_155021.jpg,sleeved,Jeskai Shrinekeeper,tdm,197,en,1,1.000,1,Jeskai Shrinekeeper (tdm 197),0.941,1,1,1,1
+sleeved/20261228_155023.jpg,sleeved,Bloomvine Regent // Claim Territory,tdm,136,en,1,1.000,1,Bloomvine Regent // Claim Territory (ptdm 136s),0.772,1,1,0,1
+foil/20261228_155033.jpg,foil,Dispelling Exhale,tdm,41,en,0,1.000,1,Collective Nightmare (mom 95),0.701,0,0,0,0
+hard/20261228_155036.jpg,hard,Piercing Exhale,tdm,151,en,0,1.000,1,Hidetsugu Consumes All // Vessel of the All-Consuming (pneo 221s),0.658,0,0,0,0
+hard/20261228_155039.jpg,hard,Encroaching Dragonstorm,tdm,142,en,1,1.000,1,Encroaching Dragonstorm (tdm 142),0.723,1,1,1,1
+hard/20261228_155041.jpg,hard,Roamer's Routine,tdm,154,en,0,1.000,1,Primeval Bounty (fdn 644),0.693,0,0,0,0
+easy/20261228_155109.jpg,easy,Giant Koi,tla,53,en,0,1.000,1,Giant Koi (tla 53),0.884,1,1,1,1
+easy/20261228_155110.jpg,easy,Geyser Leaper,tla,52,en,0,1.000,1,Geyser Leaper (tla 52),0.831,1,1,1,1
+foil/20261228_155112.jpg,foil,Lost Days,tla,62,en,0,1.000,1,Lost Days (tla 62),0.826,1,1,1,1
+easy/20261228_155114.jpg,easy,"Teo, Spirited Glider",tla,74,en,0,1.000,1,"Teo, Spirited Glider (tla 74)",0.832,1,1,1,1
+easy/20261228_155116.jpg,easy,Flexible Waterbender,tla,50,en,0,1.000,1,Flexible Waterbender (tla 50),0.860,1,1,1,1
+easy/20261228_155118.jpg,easy,"Ty Lee, Chi Blocker",tla,371,en,1,1.000,1,"Ty Lee, Chi Blocker (tla 371)",0.807,1,1,1,1
+easy/20261228_155125.jpg,easy,Crashing Wave,tla,300,en,1,1.000,1,"Brudiclad, Telchor Engineer (mul 166z)",0.752,0,0,0,0
+easy/20261228_155135.jpg,easy,It'll Quench Ya!,tla,58,en,0,1.000,1,It'll Quench Ya! (tla 58),0.789,1,1,1,1
+easy/20261228_155152.jpg,easy,Mongoose Lizard,tla,148,en,0,1.000,1,Mongoose Lizard (tla 148),0.825,1,1,1,1
+foil/20261228_155154.jpg,foil,Fire Nation Attacks,tla,299,en,1,1.000,1,Twinflame Tyrant (fdn 395),0.724,0,0,0,0
+easy/20261228_155158.jpg,easy,Boar-q-pine,tla,124,en,0,1.000,1,Boar-q-pine (tla 124),0.819,1,1,1,1
+easy/20261228_155200.jpg,easy,Treetop Freedom Fighters,tla,156,en,0,1.000,1,Treetop Freedom Fighters (tla 156),0.813,1,1,1,1
+easy/20261228_155206.jpg,easy,Yuyan Archers,tla,161,en,0,1.000,1,Yuyan Archers (tla 161),0.829,1,1,1,1
+easy/20261228_155210.jpg,easy,"Mai, Jaded Edge",tla,147,en,0,1.000,1,"Mai, Jaded Edge (tla 147)",0.721,1,1,1,1
+foil/20261228_155212.jpg,foil,Price of Freedom,tla,149,en,0,1.000,1,Hidetsugu Consumes All // Vessel of the All-Consuming (pneo 221s),0.720,0,0,0,0
+easy/20261228_155226.jpg,easy,Jet's Brainwashing,tla,143,en,0,1.000,1,Jet's Brainwashing (tla 143),0.750,1,1,1,1
+foil/20261228_155245.jpg,foil,Canyon Crawler,tla,90,en,0,1.000,1,Canyon Crawler (tla 90),0.753,1,1,1,1
+easy/20261228_155253.jpg,easy,Phoenix Fleet Airship,tla,114,en,1,1.000,1,Phoenix Fleet Airship (ptla 114s),0.783,1,1,0,1
+easy/20261228_155255.jpg,easy,Buzzard-Wasp Colony,tla,88,en,0,1.000,1,Buzzard-Wasp Colony (tla 88),0.782,1,1,1,1
+foil/20261228_155301.jpg,foil,Hog-Monkey,tla,104,en,0,1.000,1,Hog-Monkey (tla 104),0.729,1,1,1,1
+foil/20261228_155309.jpg,foil,Fire Navy Trebuchet,tla,100,en,0,1.000,1,Fire Navy Trebuchet (tla 100),0.866,1,1,1,1
+easy/20261228_155319.jpg,easy,Merchant of Many Hats,tla,110,en,0,1.000,1,Merchant of Many Hats (tla 110),0.807,1,1,1,1
+easy/20261228_155325.jpg,easy,Azula Always Lies,tla,84,en,0,1.000,1,Azula Always Lies (tla 84),0.838,1,1,1,1
+easy/20261228_155329.jpg,easy,Epic Downfall,tla,96,en,0,1.000,1,Epic Downfall (tla 96),0.791,1,1,1,1
+easy/20261228_155331.jpg,easy,Deadly Precision,tla,95,en,0,1.000,1,Deadly Precision (tla 95),0.815,1,1,1,1
+foil/20261228_155346.jpg,foil,Secret Tunnel,tla,392,en,1,1.000,1,Transcendent Message (mom 354),0.676,0,0,0,0
+sleeved/20261228_155347.jpg,sleeved,Bender's Waterskin,tla,255,en,0,1.000,1,Bender's Waterskin (tla 255),0.812,1,1,1,1
+sleeved/20261228_155349.jpg,sleeved,Forest,tla,291,en,1,1.000,1,Forest (tla 291),0.842,1,1,1,1
+foil/20261228_155351.jpg,foil,Raucous Audience,tla,190,en,0,1.000,1,Raucous Audience (tla 190),0.816,1,1,1,1
+sleeved/20261228_155352.jpg,sleeved,Octopus Form,tla,66,en,0,1.000,1,Octopus Form (tla 66),0.712,1,1,1,1
+easy/20261228_155410.jpg,easy,Thranduil's Decree,hob,56,en,0,1.000,1,Thranduil's Decree (hob 56),0.769,1,1,1,1
+easy/20261228_155413.jpg,easy,"Gandalf, Wandering Wizard",hob,41,en,0,1.000,1,"Gandalf, Wandering Wizard (hob 41)",0.923,1,1,1,1
+easy/20261228_155414.jpg,easy,Uncover the Moon-Letters,hob,57,en,1,1.000,1,Uncover the Moon-Letters (hob 57),0.710,1,1,1,1
+foil/20261228_155423.jpg,foil,Mirkwood Meditator,hob,48,en,0,1.000,1,Hidetsugu Consumes All // Vessel of the All-Consuming (pneo 221s),0.769,0,0,0,0
+easy/20261228_155426.jpg,easy,Sound the Trumpets,hob,55,en,0,1.000,1,Sound the Trumpets (hob 55),0.822,1,1,1,1
+easy/20261228_155427.jpg,easy,Confusticate and Bebother,hob,35,en,0,1.000,1,Springheart Nantuko (mh3 171),0.690,0,1,0,1
+easy/20261228_155429.jpg,easy,Elvenking's Harper,hob,38,en,0,1.000,1,Elvenking's Harper (hob 38),0.766,1,1,1,1
+easy/20261228_155452.jpg,easy,Iron Hills Stalwart,hob,102,en,0,1.000,1,Uncivil Unrest (moc 122),0.820,0,1,0,1
+easy/20261228_155453.jpg,easy,"Burn, Burn, Tree and Fern",hob,90,en,0,1.000,1,"Burn, Burn, Tree and Fern (hob 90)",0.888,1,1,1,1
+foil/20261228_155455.jpg,foil,Getaway Barrel,hob,98,en,1,1.000,1,Getaway Barrel (hob 98),0.766,1,1,1,1
+easy/20261228_155457.jpg,easy,Gundabad Opportunist,hob,101,en,0,1.000,1,Gundabad Opportunist (hob 101),0.797,1,1,1,1
+foil/20261228_155503.jpg,foil,The Misty Mountains Cold,hob,321,en,1,1.000,1,The Misty Mountains Cold (hob 321),0.771,1,1,1,1
+easy/20261228_155505.jpg,easy,Snowslope Hunter,hob,112,en,0,1.000,1,Snowslope Hunter (hob 112),0.815,1,1,1,1
+easy/20261228_155507.jpg,easy,Goblin-town Flunkies,hob,100,en,0,1.000,1,Armguard Familiar (neo 46),0.717,0,1,0,1
+easy/20261228_155511.jpg,easy,Ragged Short Spear,hob,108,en,0,1.000,1,Ragged Short Spear (hob 108),0.838,1,1,1,1
+easy/20261228_155515.jpg,easy,Pinecone Strike,hob,107,en,0,1.000,1,Hidetsugu Consumes All // Vessel of the All-Consuming (pneo 221s),0.762,0,1,0,1
+easy/20261228_155536.jpg,easy,Great Ugly-Looking Goblin // Clap! Snap!,hob,74,en,1,1.000,1,Great Ugly-Looking Goblin // Clap! Snap! (hob 74),0.809,1,1,1,1
+easy/20261228_155542.jpg,easy,Head of the Hunt,hob,75,en,1,1.000,1,Head of the Hunt (hob 75),0.852,1,1,1,1
+foil/20261228_155546.jpg,foil,Crude Bent Blade,hob,63,en,0,1.000,1,Bloodthirsty Conqueror (fdn 383),0.701,0,0,0,0
+easy/20261228_155547.jpg,easy,Rage into the Valley,hob,79,en,1,1.000,1,Rage into the Valley (hob 79),0.860,1,1,1,1
+easy/20261228_155552.jpg,easy,Ravening Warg,hob,80,en,0,1.000,1,Hidetsugu and Kairi (pmom 228s),0.735,0,0,0,0
+easy/20261228_155557.jpg,easy,Front Porch Sentries,hob,67,en,0,1.000,1,Preacher of the Schism (plci 113p),0.734,0,0,0,0
+easy/20261228_155559.jpg,easy,Nighthowl Pursuer,hob,78,en,0,1.000,1,Knight-Errant of Eos (mom 346),0.611,0,0,0,0
+sleeved/20261228_160942.jpg,sleeved,Ghalta and Mavren,mom,225,ja,1,1.000,1,Ghalta and Mavren (pmom 225s),0.789,1,1,0,1
+sleeved/20261228_160946.jpg,sleeved,"Zacama, Primal Calamity",rix,174,ja,1,1.000,1,"Zacama, Primal Calamity (cmm 365)",0.776,1,1,0,1
+sleeved/20261228_161000.jpg,sleeved,"Chishiro, the Shattered Blade",nec,1,ja,1,1.000,1,"Chishiro, the Shattered Blade (nec 1)",0.836,1,1,1,1
+sleeved/20261228_161002.jpg,sleeved,Tales of Master Seshiro // Seshiro's Living Legacy,neo,210,ja,0,1.000,1,Tales of Master Seshiro // Seshiro's Living Legacy (neo 210),0.851,1,1,1,1
+sleeved/20261228_161007.jpg,sleeved,Heir of the Ancient Fang,neo,325,ja,1,1.000,1,Heir of the Ancient Fang (neo 325),0.797,1,1,1,1
+sleeved/20261228_161011.jpg,sleeved,"Muldrotha, the Gravetide",ecc,128,ja,1,1.000,1,"Muldrotha, the Gravetide (pfdn 243s)",0.782,1,1,0,1
+sleeved/20261228_161013.jpg,sleeved,"Quandrix, the Proof",sos,286,ja,1,1.000,1,"Quandrix, the Proof (sos 286)",0.764,1,1,1,1
+sleeved/20261228_161016.jpg,sleeved,"Koma, World-Eater",fdn,121,ja,1,1.000,1,"Koma, World-Eater (pfdn 121s)",0.868,1,1,0,1
+sleeved/20261228_161030.jpg,sleeved,"Ashiok, Wicked Manipulator",woe,78,ja,1,1.000,1,"Ashiok, Wicked Manipulator (woe 78)",0.791,1,1,1,1
+sleeved/20261228_161042.jpg,sleeved,"Ozai, the Phoenix King",tla,235,ja,1,1.000,1,"Ozai, the Phoenix King (ptla 235s)",0.846,1,1,0,1
+foil/20261228_161048.jpg,foil,"Zuko, Exiled Prince",tla,163,en,0,1.000,1,"Zuko, Exiled Prince (tla 163)",0.728,1,1,1,1
+foil/20261228_161050.jpg,foil,"Azula, Ruthless Firebender",tle,101,en,1,1.000,1,Hidetsugu Consumes All // Vessel of the All-Consuming (pneo 221s),0.738,0,0,0,0
+sleeved/20261228_161055.jpg,sleeved,"Avatar Kyoshi, Earthbender",tle,130,en,1,1.000,1,"Avatar Kyoshi, Earthbender (tle 130)",0.783,1,1,1,1
+sleeved/20261228_161058.jpg,sleeved,"Toph, the First Metalbender",tla,247,en,1,1.000,1,"Toph, the First Metalbender (ptla 247s)",0.812,1,1,0,1
+sleeved/20261228_161101.jpg,sleeved,"Iroh, Grand Lotus",tla,227,en,1,1.000,1,"Iroh, Grand Lotus (tla 227)",0.830,1,1,1,1
+hard/20261228_161103.jpg,hard,The Legend of Kyoshi // Avatar Kyoshi,tla,186,en,1,1.000,1,The Legend of Kyoshi // Avatar Kyoshi (ptla 186s),0.806,1,1,0,1
+foil/20261228_161105.jpg,foil,"Hei Bai, Spirit of Balance",tla,225,en,0,1.000,1,Inventive Iteration // Living Breakthrough (pneo 57s),0.662,0,1,0,1
+sleeved/20261228_161108.jpg,sleeved,"Azula, Cunning Usurper",tla,208,en,1,1.000,1,"Azula, Cunning Usurper (tla 208)",0.807,1,1,1,1
+sleeved/20261228_161110.jpg,sleeved,"Lo and Li, Royal Advisors",tle,108,en,1,1.000,1,"Lo and Li, Royal Advisors (tle 108)",0.747,1,1,1,1
+sleeved/20261228_161111.jpg,sleeved,"Katara, Bending Prodigy",tla,59,en,0,1.000,1,"Katara, Bending Prodigy (tla 59)",0.913,1,1,1,1
+sleeved/20261228_161112.jpg,sleeved,"Hama, the Bloodbender",tla,224,en,0,1.000,1,Perplexing Test (moc 229),0.766,0,1,0,1
+hard/20261228_161821.jpg,hard,Radagast of Rhosgobel,hob,136,en,1,1.000,1,Radagast of Rhosgobel (hob 309),0.688,1,1,0,1
+hard/20261228_161823.jpg,hard,"Thorin, Mountain-king",hob,114,en,1,1.000,1,Uncivil Unrest (moc 122),0.728,0,0,0,0
+hard/20261228_161825.jpg,hard,"Nori, Teller of Tales",hob,161,en,0,1.000,1,Urabrask // The Great Work (mom 341),0.623,0,0,0,0
+hard/20261228_161828.jpg,hard,"Ori, Keeper of Songs",hob,23,en,0,1.000,1,"Ori, Keeper of Songs (hob 23)",0.702,1,1,1,1
+hard/20261228_161833.jpg,hard,"Gandalf, Spark Starter",hob,203,en,1,1.000,1,"Gandalf, Spark Starter (hob 203)",0.723,1,1,1,1
+hard/20261228_161836.jpg,hard,The Queen of Dale,hob,24,en,1,1.000,1,Path of the Enigma (moc 110),0.687,0,0,0,0
+hard/20261228_161839.jpg,hard,Wizard's Staff,hob,59,en,1,1.000,1,Wizard's Staff (hob 59),0.782,1,1,1,1
+hard/20261228_161843.jpg,hard,"Bilbo Baggins, Burglar // Take a Glance",hob,34,en,0,1.000,1,"Bilbo Baggins, Burglar // Take a Glance (hob 34)",0.699,1,1,1,1
+hard/20261228_161845.jpg,hard,"Dori, Bearer of Friends",hob,94,en,0,1.000,1,Hidetsugu Consumes All // Vessel of the All-Consuming (pneo 221s),0.713,0,0,0,0
+hard/20261228_161856.jpg,hard,Glóin the Mighty // Easy Pickings,hob,99,en,1,1.000,1,Thoughtseize (otp 70),0.617,0,0,0,0
+hard/20261228_161859.jpg,hard,Bard the Bowman,hob,145,en,0,1.000,1,Thoughtseize (otp 70),0.676,0,0,0,0
+hard/20261228_161902.jpg,hard,"Smaug, the Great Calamity // Spew Flame",hob,109,en,0,1.000,1,Hidetsugu Consumes All // Vessel of the All-Consuming (pneo 221s),0.748,0,0,0,0
+hard/20261228_161905.jpg,hard,"Dáin, Lord of the Iron Hills",hob,8,en,0,1.000,1,Hidetsugu and Kairi (pmom 228s),0.704,0,0,0,0
+hard/20261228_161908.jpg,hard,"Thranduil, Sindarin Liege // Silvan Rally",hob,233,en,1,1.000,1,"Sheoldred, Whispering One (mul 146)",0.655,0,0,0,0
+hard/20261228_161909.jpg,hard,Óin the Brave,hob,106,en,0,1.000,1,Hidetsugu Consumes All // Vessel of the All-Consuming (pneo 221s),0.670,0,0,0,0
+hard/20261228_161911.jpg,hard,Fíli the Pathfinder,hob,14,en,1,1.000,1,Deeproot Wayfinder (mom 369),0.664,0,0,0,0
+hard/20261228_161913.jpg,hard,"Beorn, Reluctant Host // Till and Tend",hob,118,en,0,1.000,1,Hidetsugu Consumes All // Vessel of the All-Consuming (pneo 221s),0.654,0,0,0,0
+hard/20261228_161916.jpg,hard,Gollum the Abandoned,hob,72,en,0,1.000,1,Gollum the Abandoned (hob 72),0.765,1,1,1,1
