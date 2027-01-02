@@ -1,7 +1,8 @@
-"""Phase 3, steps 2 and 4: score the scanner on the test set.
+"""Phase 3 and 4: score the scanner on the test set.
 
     uv run python src/evaluate.py --corners labels     # corners you clicked: tests the matching only
     uv run python src/evaluate.py --corners contour    # OpenCV finds the card: the full baseline
+    uv run python src/evaluate.py --corners yolo       # the trained YOLO model finds the card (Phase 4)
 
 Two scores, each as top-1 (best match is right) and top-5 (right one is in the best 5):
   card      right card, any printing      -> all photos
@@ -20,7 +21,8 @@ import cv2
 import numpy as np
 from tqdm import tqdm
 
-from detect_contour import detect
+import detect_contour
+import detect_yolo
 from matching import CARD_H, CARD_W, DATA, MODELS, ROOT, Embedder, Index, load_image, order_corners, read_csv, warp
 
 PHOTOS = ROOT / "test" / "photos"
@@ -50,10 +52,11 @@ def percent(rows, column):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", choices=MODELS, default="dinov2")
-    ap.add_argument("--corners", choices=["labels", "contour"], default="labels")
+    ap.add_argument("--corners", choices=["labels", "contour", "yolo"], default="labels")
     ap.add_argument("--random-weights", action="store_true", help="only for testing the code")
     args = ap.parse_args()
     run = f"{args.model}_{args.corners}"
+    detect = {"contour": detect_contour.detect, "yolo": detect_yolo.detect}.get(args.corners)
 
     labels = read_csv(ROOT / "test" / "labels.csv")
     cards = {c["scryfall_id"]: c for c in read_csv(DATA / "cards.csv")}

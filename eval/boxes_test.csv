@@ -1,0 +1,11 @@
+detector,group,photos,precision,recall,mAP50,mAP50-95
+yolo,all,107,99.1,100.0,100.0,97.9
+yolo,easy,34,97.1,100.0,100.0,100.0
+yolo,foil,21,100.0,100.0,100.0,98.4
+yolo,hard,21,100.0,100.0,100.0,93.7
+yolo,sleeved,31,100.0,100.0,100.0,98.9
+contour,all,107,100.0,66.4,-,-
+contour,easy,34,100.0,64.7,-,-
+contour,foil,21,100.0,71.4,-,-
+contour,hard,21,100.0,19.0,-,-
+contour,sleeved,31,100.0,96.8,-,-
